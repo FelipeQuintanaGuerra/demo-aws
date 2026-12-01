@@ -1,12 +1,12 @@
 import json
 
 # Para la demo: cambiar VERSION y hacer git push dispara todo el pipeline.
-VERSION = "2"
+VERSION = "3"
 
 # Para la demo de rollback: poner en True y hacer push.
 # Simula un bug que los tests NO detectan (solo falla con un "context" real de
 # Lambda), asi que llega al canario y la alarma de CloudWatch lo revierte.
-FALLAR = True
+FALLAR = False
 
 
 def lambda_handler(event, context):
